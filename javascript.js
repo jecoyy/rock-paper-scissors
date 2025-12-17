@@ -23,5 +23,9 @@ function getComputerChoice() {
 getComputerChoice()
 
 function getHumanChoice() {
-    
+    let humanChoice = prompt("Rock, Paper or Scissors?")
+    console.log(humanChoice)
 }
+
+getHumanChoice()
+
